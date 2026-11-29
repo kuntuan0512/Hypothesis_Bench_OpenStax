@@ -3,6 +3,8 @@
 A browser game for the OpenStax *Biology 2e* textbook. The student chooses an experiment that can tell two ideas apart, predicts its result, runs it on simulated data, and commits to a verdict that is judged against their own evidence.
 ELEC 631 (Fall 2026), team Hypotheticals (Group 3).
 
+**Play online:** <https://yashvakilna.github.io/Hypothesis_Bench_OpenStax/> (GitHub Pages, served from the `main` branch of the fork `yashvakilna/Hypothesis_Bench_OpenStax`).
+
 ## Motivation
 
 <p align="center">
@@ -44,7 +46,9 @@ ELEC 631 (Fall 2026), team Hypotheticals (Group 3).
 
 ## Run it
 
-Open `hypothesis-bench.html` in a web browser. There is no install and no build step.
+Play it online at <https://yashvakilna.github.io/Hypothesis_Bench_OpenStax/>. The root address redirects to `hypothesis-bench.html`. Switches work there too, e.g. <https://yashvakilna.github.io/Hypothesis_Bench_OpenStax/hypothesis-bench.html?farm>.
+
+Or open `hypothesis-bench.html` in a web browser. There is no install and no build step.
 
 - The page loads three.js r128 (from cdnjs, for the 3D farm) and the Fredoka font (Google Fonts). Offline, the farm becomes a flat card with the same buttons, and the text uses the system font.
 - Development checks ran on a local server: run `python3 -m http.server` in this folder and open <http://localhost:8000/hypothesis-bench.html>. The Save download was not checked from a file opened directly (`file://`).
