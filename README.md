@@ -1,5 +1,5 @@
 # Hypothesis Bench
-
+ 
 A browser game for the OpenStax *Biology 2e* textbook. The student chooses an experiment that can tell two ideas apart, predicts its result, runs it on simulated data, and commits to a verdict that is judged against their own evidence.
 ELEC 631 (Fall 2026), team Hypotheticals (Group 3).
 
