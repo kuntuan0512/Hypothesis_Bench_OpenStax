@@ -107,6 +107,14 @@ The game logs each answer and screen change in the browser (localStorage). On th
 | [NOTES.md](NOTES.md)         | Development log by screen: what was built, checked and not checked                                                                       |
 | [design/](design/)           | Design files for Inside the pea, the Broken toaster and the Enzyme lab, the 2:1 design, the answer-file format, check scripts, and `figures/` (Fig. 1.6 from *Biology 2e*, used in the Motivation). The intro, Linked genes and DNA copying have no design file yet. |
 
+## Code availability
+
+The source code for Hypothesis Bench, which includes the game, is publicly available at <https://github.com/yashvakilna/Hypothesis_Bench_OpenStax>. A playable version is hosted at <https://yashvakilna.github.io/Hypothesis_Bench_OpenStax/hypothesis-bench.html>. Content from OpenStax *Biology 2e* is used under the Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International license (CC BY-NC-SA 4.0). The three-dimensional farm environment uses the three.js library (release r128).
+
+## License
+
+The code in this repository is released under the MIT License. See [LICENSE](LICENSE). Content quoted, adapted or reproduced from *Biology 2e* (text and figures, including Fig. 1.6) stays under CC BY-NC-SA 4.0. The MIT License does not cover it.
+
 ## Credits and sources
 
 - Team Hypotheticals (Group 3): Vivian Zhu, Qichang Lei, Thomas Duong, Yash Vakilna.
